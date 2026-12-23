@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idempotent-agent-tools"
+version = "0.1.0"
+description = "Decision keys for AI agent tool calls: retries replay instead of duplicating refunds, emails and writes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Twinkle Kariya" }]
+keywords = ["ai-agents", "idempotency", "retries", "llm", "reliability"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["agentkey"]
